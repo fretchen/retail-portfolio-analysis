@@ -1,0 +1,36 @@
+# =============================================================================
+# Housing Analysis — Household Configuration
+# =============================================================================
+# Copy this file to config.local.toml and fill in your real values.
+# config.local.toml is gitignored and will NOT be committed.
+# =============================================================================
+
+[property]
+purchase_price = 450_000        # current market value in EUR without transaction costs
+area_sqm = 90                   # living area in m²
+
+[mortgage]
+mortgage_balance = 344_000      # EUR — current remaining balance
+interest_rate_pa = 0.015        # annual mortgage interest rate
+monthly_payment = 1_600         # EUR — annuity (interest + principal)
+fixed_rate_years_remaining = 15 # years of fixed-rate period left
+transaction_cost_pct = 0.10     # purchase transaction costs (GrESt + Notar + Makler)
+
+[running_costs]
+maintenance_eur_sqm_pa = 15     # EUR/m²/year (simplified Peters rule)
+property_tax_pa = 600           # EUR/year (Grundsteuer)
+insurance_pa = 400              # EUR/year (Gebäudeversicherung)
+
+[imputed_rent]
+comparable_rent_cold_pm = 900   # EUR/month (Kaltmiete for comparable flat)
+
+[portfolio]
+cash_savings = 10_000           # EUR
+
+# ETF positions: value in EUR per ETF (not share counts)
+[portfolio.etf_positions_eur]
+IBCS = 5_000
+EUNH = 5_000
+SXR8 = 20_000
+SXRT = 5_000
+"3SUD" = 5_000

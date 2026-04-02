@@ -1,0 +1,23 @@
+City,Bundesland,Region_aprior,Cluster,Cluster_id
+Hamburg,Hamburg,Nord,CL1 (West-dom.),1
+Berlin,Berlin,Ost,CL1 (West-dom.),1
+Erfurt,Thüringen,Ost,CL1 (West-dom.),1
+Leipzig,Sachsen,Ost,CL1 (West-dom.),1
+Potsdam,Brandenburg,Ost,CL1 (West-dom.),1
+München,Bayern,Süd,CL1 (West-dom.),1
+Stuttgart,Baden-Württemberg,Süd,CL1 (West-dom.),1
+Düsseldorf,Nordrhein-Westfalen,West,CL1 (West-dom.),1
+Frankfurt am Main,Hessen,West,CL1 (West-dom.),1
+Köln,Nordrhein-Westfalen,West,CL1 (West-dom.),1
+Münster,Nordrhein-Westfalen,West,CL1 (West-dom.),1
+Rhein-Erft-Kreis,Nordrhein-Westfalen,West,CL1 (West-dom.),1
+Dresden,Sachsen,Ost,CL2 (West-dom.),2
+Karlsruhe,Baden-Württemberg,Süd,CL2 (West-dom.),2
+Bochum,Nordrhein-Westfalen,West,CL2 (West-dom.),2
+Dortmund,Nordrhein-Westfalen,West,CL2 (West-dom.),2
+Kreis Mettmann,Nordrhein-Westfalen,West,CL2 (West-dom.),2
+Wiesbaden,Hessen,West,CL2 (West-dom.),2
+Lübeck,Schleswig-Holstein,Nord,CL3 (West-dom.),3
+Chemnitz,Sachsen,Ost,CL3 (West-dom.),3
+Bonn,Nordrhein-Westfalen,West,CL3 (West-dom.),3
+Duisburg,Nordrhein-Westfalen,West,CL3 (West-dom.),3

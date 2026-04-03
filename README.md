@@ -115,6 +115,7 @@ The local config is gitignored and never committed.
 | 05 | `05_risiko` | Total portfolio risk | Balance-sheet CtV decomposition, VaR/CVaR Monte Carlo, crisis scenarios |
 | 06 | `06_rent_vs_buy` | Buy vs. Rent Monte Carlo | 20-year cash-flow simulation (50k paths) comparing buy vs. rent outcomes |
 | 06b | `06b_risiko_hedge` | Rent-hedge risk adjustment | Parametric variance swap: how much housing risk remains after the rent hedge? |
+| 06c | `06c_utility_rent_vs_buy` | Utility-based rent vs. buy | CRRA utility over terminal wealth: crossover γ*, floor sensitivity, conditional CEW |
 
 ### Main conclusions (Housing)
 
@@ -170,7 +171,7 @@ retail-portfolio-analysis/
 │   └── housing/               # GREIX Excel files (Frankfurt ETW + Deutschland Miete)
 ├── notebooks/
 │   ├── etf/                   # ETF analysis (01–07)
-│   └── housing/               # Housing analysis (00–06b)
+│   └── housing/               # Housing analysis (00–06c)
 ├── papers/                    # Literature summaries (.md only; PDFs gitignored)
 ├── src/rpa/                   # Shared Python package
 │   ├── allocation.py          # 1/N, MinVar-LW, Risk Parity, Risk Budget, HRP
